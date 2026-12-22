@@ -98,7 +98,8 @@ class LibraryExporter {
         // トラック情報を収集
         let tracks = library.allMediaItems.map { item -> TrackInfo in
             TrackInfo(
-                persistentID: item.persistentID.stringValue,
+                // Music Library XML の "Persistent ID" と同じ 16 桁の大文字 16 進数にそろえる
+                persistentID: String(format: "%016llX", item.persistentID.uint64Value),
                 title: item.title,
                 artist: item.artist?.name,
                 albumArtist: item.album.albumArtist,

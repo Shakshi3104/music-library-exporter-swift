@@ -45,7 +45,7 @@ swift build -c release
 | 項目 | 説明 |
 |------|------|
 | snapshot_date | エクスポート日時 |
-| persistent_id | トラックの固有ID |
+| persistent_id | トラックの固有ID（16 桁の大文字 16 進数。Music Library XML の Persistent ID と同じ値） |
 | title | 曲名 |
 | artist | アーティスト名 |
 | album_artist | アルバムアーティスト名 |
